@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(self["webpackChunkbanking"])?self["webpackChunkbanking"]:self["webpackChunkbanking"]=[]).push([[594],{1749:function(n,a,u){u.r(a),u.d(a,{default:function(){return l}});var s=function(){var n=this;n._self._c;return n._m(0)},t=[function(){var n=this,a=n._self._c;return a("div",{staticClass:"about"},[a("h1",[n._v("This is an about page")])])}],r=u(1656),e={},i=(0,r.A)(e,s,t,!1,null,null,null),l=i.exports}}]);
+//# sourceMappingURL=about.b3856c80.js.map
